@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cadastro</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="app-grid">
+  <div class="wrapper container">
+    <header class="header">
+      <div class="top flex" style="justify-content:space-between;align-items:center">
+        <div class="brand"><h1>Cadastro</h1></div>
+        <nav class="navbar" aria-label="Menu principal">
+          <ul class="nav-list">
+            <li><a href="index.html">Início</a></li>
+            <li><a href="projetos.html">Projetos</a></li>
+            <li><a href="cadastro.html">Cadastro</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <section>
+        <h2>Formulário de Cadastro</h2>
+
+        <form method="post" class="mt-2" novalidate>
+          <fieldset>
+            <legend>Dados Pessoais</legend>
+
+            <label for="nome">Nome Completo:</label>
+            <input id="nome" class="input" type="text" name="nome" required>
+
+            <label for="email">Email:</label>
+            <input id="email" class="input" type="email" name="email" required>
+
+            <label for="cpf">CPF:</label>
+            <input id="cpf" class="input" type="text" name="cpf" pattern="\d{3}\.\d{3}\.\d{3}-\d{2}" placeholder="000.000.000-00" required>
+
+            <label for="telefone">Telefone:</label>
+            <input id="telefone" class="input" type="tel" name="telefone" pattern="\(\d{2}\) \d{4,5}-\d{4}" placeholder="(00) 00000-0000" required>
+
+            <label for="nascimento">Data de Nascimento:</label>
+            <input id="nascimento" class="input" type="date" name="nascimento" required>
+          </fieldset>
+
+          <fieldset>
+            <legend>Endereço</legend>
+
+            <label for="endereco">Endereço:</label>
+            <input id="endereco" class="input" type="text" name="endereco" required>
+
+            <label for="cep">CEP:</label>
+            <input id="cep" class="input" type="text" name="cep" pattern="\d{5}-\d{3}" placeholder="00000-000" required>
+
+            <label for="cidade">Cidade:</label>
+            <input id="cidade" class="input" type="text" name="cidade" required>
+
+            <label for="estado">Estado:</label>
+            <select id="estado" class="input" name="estado" required>
+              <option value="">Selecione</option>
+              <option value="DF">DF</option>
+              <option value="SP">SP</option>
+              <option value="RJ">RJ</option>
+            </select>
+          </fieldset>
+
+          <button type="submit" class="btn mt-2">Enviar</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>&copy; 2025 Organização Solidária</p>
+    </footer>
+  </div>
+</body>
+</html>
